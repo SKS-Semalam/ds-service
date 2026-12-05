@@ -1,0 +1,9 @@
+# Versi yang dipakai saat dataset & model dibuat (Python 3.13)
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1   # model/risk_model.joblib dibuat dengan versi ini
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+# Opsional: notebook otomatis memakai XGBoost jika terpasang
+# xgboost
